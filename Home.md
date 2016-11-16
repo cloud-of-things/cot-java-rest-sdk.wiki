@@ -4,6 +4,20 @@
 
 You can find information for developers in this section.
 
+## Build the project
+
+To run the integration tests you should now use 'mvn integration-test'
+
+## Testing
+
+The project uses following kind of tests
+* Unit tests
+* Integration tests (class suffix xyz**IT**.java) with 
+
+In maven, 
+* the goal `test` runs all unit tests,
+* the goal `integration-test` runs unit and integration tests.
+
 ## Code Conventions/Style
 _tdb_
 
