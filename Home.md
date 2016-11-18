@@ -19,7 +19,9 @@ In maven,
 * the goal `integration-test` runs unit and integration tests.
 
 ## Code Conventions/Style
-_tdb_
+
+* Write tests
+* Keep it simple
 
 ## Error Handling
 
